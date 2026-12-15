@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-15
+
+- **[Magnitude](https://github.com/magnitudedev/magnitude)** — An inference engine that splits a model across GPU, RAM and SSD so large models run on an ordinary Mac or PC, on Apple Silicon, NVIDIA, AMD, Intel, or a CPU alone. Apache-2.0.
+
+- **[Unsloth](https://github.com/unslothai/unsloth)** — Now a desktop app for running and training models locally, with support listed for GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4 and FLUX. Apache-2.0.
+
+- **[OpenCLI](https://github.com/jackwener/OpenCLI)** — Turns a website into CLI commands and drives the Chrome you are already signed into for coding agents (Claude Code, Cursor, MCP), with more than 170 site adapters built in. Apache-2.0.
+
+- **[LangBot](https://github.com/langbot-app/LangBot)** — Runs AI bots inside chat platforms: Discord, Slack, Telegram, LINE, WhatsApp, WeChat, Feishu, QQ and Matrix, wired to ChatGPT, DeepSeek, Claude, Gemini, Ollama, Dify or n8n. Apache-2.0.
+
+- **[LibreDesk](https://github.com/abhinavxd/libredesk)** — A self-hosted customer support desk in a single binary: email, live chat and WhatsApp in one inbox, described by its authors as a lighter alternative to Intercom, Zendesk and Chatwoot. AGPL-3.0.
+
 ## 2026-12-14
 
 - **[Microsoft Freehand](https://github.com/microsoft/FreeHand)** — Microsoft's open-source agent harness, built on the claim that preset workflows help weaker models and hold back frontier ones. It ships one `bash` tool, a prompt of about 200 words, and lets the model manage its own context. It is alpha and has no sandbox, so commands run with your permissions and nothing asks first; the README says to use a container or VM for code you do not trust. MIT licensed.
