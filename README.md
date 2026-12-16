@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-16
+
+- **[HyperFrames](https://github.com/heygen-com/hyperframes)** — HeyGen's open-source video editor: write HTML and render MP4, or edit and remake existing footage from Claude Code, Codex or their free Studio app. Apache-2.0.
+
+- **[Trivy](https://github.com/aquasecurity/trivy)** — A scanner that finds vulnerabilities, misconfigurations, secrets and SBOMs across containers, Kubernetes, repositories and clouds. Apache-2.0.
+
+- **[Archify](https://github.com/tt-a1i/archify)** — An agent skill that turns an idea, a plan or a codebase into an interactive diagram or a one-page answer, with ten diagram types and PR walkthroughs. Apache-2.0.
+
+- **[Flectar Mail](https://github.com/flectar/mail)** — A native mail client written in Rust for Windows, macOS, Linux, Android and iOS, with IMAP, JMAP, calendar and contacts; its README says it idles at around 20 MB of private memory. AGPL-3.0.
+
+- **[Skills for Real Engineers](https://github.com/mattpocock/skills)** — A set of small, composable skills for coding agents, written for engineers building real applications instead of handing the whole process to a framework. MIT.
+
 ## 2026-12-15
 
 - **[Magnitude](https://github.com/magnitudedev/magnitude)** — An inference engine that splits a model across GPU, RAM and SSD so large models run on an ordinary Mac or PC, on Apple Silicon, NVIDIA, AMD, Intel, or a CPU alone. Apache-2.0.
