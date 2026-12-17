@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-17
+
+- **[Hindsight](https://github.com/hindsightai/hindsight)** — An agent memory system built around learning over time rather than only recalling past conversations, which is where most memory layers stop. MIT.
+
+- **[WaCRM](https://github.com/ArnasDon/wacrm)** — A self-hostable WhatsApp CRM template: shared inbox, contacts, sales pipelines, broadcasts and no-code automations, meant to be forked, rebranded and hosted yourself. MIT.
+
+- **[Rusty Teams](https://github.com/danieldaeschle/rusty-teams)** — A native, fast Microsoft Teams chat client for the desktop, offered as a lighter alternative to the official app. MIT.
+
+- **[Passenger](https://github.com/Zaneris/passenger)** — An open-source C# and .NET IDE for Windows, macOS and Linux: a Roslyn-based editor, a debugger with Hot Reload, a CPU and memory profiler, XAML tooling and an MCP server for coding agents. MIT.
+
+- **[MiniMax Code](https://github.com/MiniMax-AI/minimax-code)** — An open-source agentic coding harness with a local runtime: a terminal TUI, a headless CLI, TypeScript and Python SDKs, and an ACP server. MIT.
+
 ## 2026-12-16
 
 - **[HyperFrames](https://github.com/heygen-com/hyperframes)** — HeyGen's open-source video editor: write HTML and render MP4, or edit and remake existing footage from Claude Code, Codex or their free Studio app. Apache-2.0.
