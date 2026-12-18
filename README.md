@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-18
+
+- **[Anarlog](https://github.com/fastrepl/anarlog)** — A local-first AI notepad for meetings: no bot joins the call, notes live in a local SQLite file, and you bring your own model key. A native Rust/GPUI alternative to Granola. MIT.
+
+- **[Cinetic](https://github.com/Leonxlnx/cinetic)** — A motion design skill for coding agents: give the agent a brief and it writes the script, animates the artwork, cuts to music and exports the film, handing back the code to change it. MIT.
+
+- **[openpilot](https://github.com/commaai/openpilot)** — An operating system for robotics, used today to upgrade driver assistance on more than 300 supported car models. MIT.
+
+- **[GPUI](https://github.com/zed-industries/gpui)** — A GPU-accelerated UI framework for Rust that mixes immediate and retained modes, and the framework the Zed editor is built on. Apache-2.0.
+
+- **[Superpowers](https://github.com/obra/superpowers)** — A software development methodology for coding agents built from small composable skills, covering the work from idea and planning through implementation and review. MIT.
+
 ## 2026-12-17
 
 - **[Hindsight](https://github.com/hindsightai/hindsight)** — An agent memory system built around learning over time rather than only recalling past conversations, which is where most memory layers stop. MIT.
