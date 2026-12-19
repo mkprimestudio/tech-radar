@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-19
+
+- **[Gemini Skills](https://github.com/google-gemini/gemini-skills)** — Google's own library of skills for the Gemini API, SDK and model interactions, made to keep an agent's knowledge of the API current instead of frozen at training time. Apache-2.0.
+
+- **[World Monitor](https://github.com/koala73/worldmonitor)** — An open-source real-time global intelligence dashboard with a REST API and an MCP server, covering geopolitics, conflicts, shipping chokepoints, markets and country risk. AGPL-3.0.
+
+- **[Argus](https://github.com/Ray-lea/Argus)** — A modern Windows task manager written in Rust with GPUI, presented as a faster and more detailed replacement for the built-in one. AGPL-3.0.
+
+- **[Unity Catalog](https://github.com/unitycatalog/unitycatalog)** — An open, multi-modal catalog for data and AI assets, with a format- and engine-agnostic interface over tables, files and models. Apache-2.0.
+
+- **[Decepticon](https://github.com/BitterSecurity/Decepticon)** — An autonomous hacking agent built for red-team and penetration-testing work. Apache-2.0. Only point it at systems you own or are authorised to test.
+
 ## 2026-12-18
 
 - **[Anarlog](https://github.com/fastrepl/anarlog)** — A local-first AI notepad for meetings: no bot joins the call, notes live in a local SQLite file, and you bring your own model key. A native Rust/GPUI alternative to Granola. MIT.
