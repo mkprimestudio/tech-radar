@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-20
+
+- **[age](https://github.com/FiloSottile/age)** — A small, modern file encryption tool and Go library: short explicit keys, no config options, and composable the way UNIX tools are. BSD-3-Clause.
+
+- **[Gopeed](https://github.com/GopeedLab/gopeed)** — A fast cross-platform download manager for HTTP, BitTorrent, Magnet, HLS, FTP and ed2k, written in Go with a Flutter UI. GPL-3.0.
+
+- **[tailcat](https://github.com/tailscale/tailcat)** — netcat over Tailscale's data plane without the control plane, from Tailscale's own team. BSD-3-Clause.
+
+- **[Basalt](https://github.com/jesdga95/basalt)** — A local inference engine tuned for NVIDIA Blackwell, aimed at running large models on your own GPU. MIT.
+
+- **[Orca](https://github.com/stablyai/orca)** — Runs a fleet of coding bots on the subscription you already pay for (Claude Code, Codex, Grok), on desktop, mobile or a remote runtime. MIT.
+
 ## 2026-12-19
 
 - **[Gemini Skills](https://github.com/google-gemini/gemini-skills)** — Google's own library of skills for the Gemini API, SDK and model interactions, made to keep an agent's knowledge of the API current instead of frozen at training time. Apache-2.0.
