@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-21
+
+- **[garak](https://github.com/NVIDIA/garak)** — NVIDIA's open-source vulnerability scanner for LLMs: it probes a model for jailbreaks, data leakage, prompt injection and other failure modes, then reports what got through. Apache-2.0.
+
+- **[GNM](https://github.com/google/GNM)** — Google's open ecosystem of parametric human models and perception stacks, starting with GNM Head, aimed at building realistic 3D heads and faces from a compact set of parameters. Apache-2.0.
+
+- **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** — A fully local alternative to ElevenLabs: voice cloning, voice design, dubbing, dictation, transcription and audiobook creation, running on your own machine. AGPL-3.0.
+
+- **[3FS](https://github.com/deepseek-ai/3FS)** — DeepSeek's distributed file system built for AI training and inference workloads; the vnext branch adds erasure coding and a dedicated KVCache client. MIT.
+
+- **[Mermaid](https://github.com/mermaid-js/mermaid)** — Generates flowcharts, sequence diagrams and mind maps from plain text the way Markdown renders prose; version 13 shipped this week. MIT.
+
 ## 2026-12-20
 
 - **[age](https://github.com/FiloSottile/age)** — A small, modern file encryption tool and Go library: short explicit keys, no config options, and composable the way UNIX tools are. BSD-3-Clause.
