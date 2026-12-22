@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-22
+
+- **[NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA's open computer-use agent and CLI, which runs desktop, browser and terminal workflows across several isolated machines from one terminal. Apache-2.0.
+
+- **[Reverse API Engineer](https://github.com/kalil0321/reverse-api-engineer)** — Turns a website into a typed API client, driven by Claude Code, Codex, Cursor or OpenCode. MIT.
+
+- **[open-code-review](https://github.com/alibaba/open-code-review)** — Alibaba's code review tool, pairing deterministic pipelines with an LLM agent to leave line-level comments, with built-in rules for null-pointer, thread-safety, XSS and SQL injection issues. Apache-2.0.
+
+- **[OpenHack](https://github.com/openhackai/OpenHack)** — A local AI security scanner that reviews source code and pentests running web apps you are authorised to test. AGPL-3.0.
+
+- **[google/skills](https://github.com/google/skills)** — Google's own set of agent skills for its products and technologies, packaged for coding agents. Apache-2.0.
+
 ## 2026-12-21
 
 - **[garak](https://github.com/NVIDIA/garak)** — NVIDIA's open-source vulnerability scanner for LLMs: it probes a model for jailbreaks, data leakage, prompt injection and other failure modes, then reports what got through. Apache-2.0.
