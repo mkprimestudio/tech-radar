@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-23
+
+- **[Chrome 159 stable](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html)** — Google shipped 159.0.8154.112/.113 for Windows and macOS, and 159.0.8154.112 for Linux, on December 17 with 16 security fixes, one of them critical: a use-after-free in FileAPI. Worth updating if you run anything in Chrome.
+
+- **[jcode](https://github.com/1jehuang/jcode)** — A coding agent harness written in Rust for heavy multi-agent development workflows, with a terminal UI. MIT.
+
+- **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** — A personal trading agent from HKUDS with backtesting and a multi-agent setup. Research tooling, not advice. MIT.
+
+- **[horizon](https://github.com/horizon-rust/horizon)** — Minecraft 26.3 rewritten in Rust, aiming to run the same world on a native engine. LGPL-3.0.
+
+- **[ohmygame](https://github.com/WhiteTowerAI/ohmygame)** — An open-source studio for making games with AI in one app: a game canvas, your own model key, nothing tied to a hosted service. Apache-2.0.
+
 ## 2026-12-22
 
 - **[NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA's open computer-use agent and CLI, which runs desktop, browser and terminal workflows across several isolated machines from one terminal. Apache-2.0.
