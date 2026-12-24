@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-24
+
+- **[LiteLLM](https://github.com/BerriAI/litellm)** — An AI gateway that calls 100+ model APIs through one OpenAI-style interface, with cost tracking, guardrails, load balancing and logging. MIT, except the `litellm/enterprise/` directory which carries its own licence.
+
+- **[pi](https://github.com/earendil-works/pi)** — An agent toolkit from Mario Zechner and Armin Ronacher: a unified LLM API, an agent loop, a terminal UI and a coding-agent CLI in one project. MIT.
+
+- **[sandbox-runtime](https://github.com/anthropics/sandbox-runtime)** — Anthropic's lightweight sandbox that puts filesystem and network restrictions on arbitrary processes at the OS level, without needing a container. Apache-2.0.
+
+- **[monty](https://github.com/pydantic/monty)** — Pydantic's secure Python sandbox written in Rust, built for running code an AI wrote. MIT.
+
+- **[t3code](https://github.com/pingdotgg/t3code)** — Controls Claude Code, Codex and similar agents from any computer or phone. MIT.
+
 ## 2026-12-23
 
 - **[Chrome 159 stable](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html)** — Google shipped 159.0.8154.112/.113 for Windows and macOS, and 159.0.8154.112 for Linux, on December 17 with 16 security fixes, one of them critical: a use-after-free in FileAPI. Worth updating if you run anything in Chrome.
