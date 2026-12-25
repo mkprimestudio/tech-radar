@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-25
+
+- **[Immich](https://github.com/immich-app/immich)** — A high-performance, self-hosted photo and video library with mobile apps, usually described as the open alternative to Google Photos. AGPL-3.0.
+
+- **[MLflow](https://github.com/mlflow/mlflow)** — An open-source AI engineering platform for agents, LLMs and classic ML: debug, evaluate, monitor and compare runs, with access control over models and data. Apache-2.0.
+
+- **[echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)** — Turns Echo Dot 2/3 and Echo 2 speakers into local Home Assistant voice satellites: it keeps Amazon's microphone processing and wake word, replaces Alexa with a small local daemon, and needs no cloud. MIT.
+
+- **[Arman VPN Client](https://github.com/armanlife/arman-vpn-client)** — An unofficial Firefox VPN client for Android, Windows, macOS and Linux that signs in with your Mozilla account. GPL-3.0.
+
+- **[Rune](https://github.com/anomalyco/rune)** — A native UI framework that spans Rust, Swift, Kotlin and the web from one codebase. MIT.
+
 ## 2026-12-24
 
 - **[LiteLLM](https://github.com/BerriAI/litellm)** — An AI gateway that calls 100+ model APIs through one OpenAI-style interface, with cost tracking, guardrails, load balancing and logging. MIT, except the `litellm/enterprise/` directory which carries its own licence.
