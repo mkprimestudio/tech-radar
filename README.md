@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-26
+
+- **[Transitions.dev](https://github.com/Jakubantalik/transitions.dev)** — A collection of 66+ crafted CSS transitions, each shown as an interactive card, plus a motion skill for agents. Free for personal and commercial use with a custom licence; the tooling is MIT.
+
+- **[Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge)** — Agent skills that turn a request into 2D game art: characters, moves and maps, and small games you can play in the browser. MIT.
+
+- **[Gemini DemoLab](https://github.com/google-gemini/demolab)** — The Gemini team's library of skills, prompts and scripts for building and reproducing their model demos. Apache-2.0.
+
+- **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — A design-intelligence skill that pushes a coding agent toward professional UI and UX across platforms. MIT.
+
+- **[HexStrike AI](https://github.com/0x4m4/hexstrike-ai)** — An MCP server that lets agents drive 150+ security tools for pentesting and vulnerability discovery. MIT. Use it only on systems you own or are authorised to test.
+
 ## 2026-12-25
 
 - **[Immich](https://github.com/immich-app/immich)** — A high-performance, self-hosted photo and video library with mobile apps, usually described as the open alternative to Google Photos. AGPL-3.0.
