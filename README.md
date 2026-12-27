@@ -8,6 +8,18 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+## 2026-12-27
+
+- **[Claude Opus 5.6 and Sonnet 5.6 in Copilot](https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/)** — Both are now generally available in GitHub Copilot. Opus 5.6 requires data retention by default so Anthropic's safety classifiers can run; zero data retention is available for eligible enterprise customers. (GitHub Changelog, 21 Dec)
+
+- **[Secret scanning: Anthropic and Baseten detectors](https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/)** — Secret scanning now catches Anthropic OAuth tokens and client secrets, Baseten API keys, LogicMonitor SCIM tokens and Stone Pagamentos keys, and push protection blocks Anthropic tokens by default. (GitHub Changelog, 26 Dec)
+
+- **[GitHub Apps trust Actions workflows](https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/)** — In public preview, a trusted Actions workflow can use its OIDC token to authenticate as a GitHub App, which cuts down on static credentials stored in Actions secrets. (GitHub Changelog, 18 Dec)
+
+- **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** — A DeepSeek harness that runs coding agents natively on a phone and can also drive your computer remotely. AGPL-3.0.
+
+- **[claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — Notes and practices for moving from vibe coding to agentic engineering with Claude Code. MIT.
+
 ## 2026-12-26
 
 - **[Transitions.dev](https://github.com/Jakubantalik/transitions.dev)** — A collection of 66+ crafted CSS transitions, each shown as an interactive card, plus a motion skill for agents. Free for personal and commercial use with a custom licence; the tooling is MIT.
