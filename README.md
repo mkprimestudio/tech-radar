@@ -1,14 +1,33 @@
-# Tech Radar
+<div align="center">
 
-A daily log of tech news and tools worth knowing about, kept by [Mohamed Kamal](https://github.com/mkprimestudio).
+<img src="banner.png" alt="Tech Radar: a daily log of tech news and tools, checked at the source" width="1200">
 
-Three to five entries a day, newest first: a release, a platform change that breaks things, or a tool worth a look. Each entry links to the original source and was checked there before it went in. No copied text, no numbers I did not read on the source, no sponsor links.
+<h1>Tech news, checked at the source.</h1>
 
-The one exception is the small "From the maintainer" note at the bottom.
+<p>
+  <a href="https://github.com/mkprimestudio/tech-radar"><img src="https://img.shields.io/badge/source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source on GitHub"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22C55E?style=for-the-badge" alt="License: MIT"></a>
+</p>
 
----
+</div>
 
-## 2026-12-27
+Tech Radar is a daily log of tech news and tools worth knowing about: a release, a platform change that breaks things, or a tool worth a look.
+Three to five entries a day, newest first, each one linked to its original source and read there before it went in.
+
+## How it is kept
+
+- **Read at the source.** Every entry links to the page it came from, and the entry says what that page says. No copied paragraphs, no numbers I did not read myself.
+- **No sponsor links, no affiliate links, no referral codes.** If an entry is here, it is because it was worth knowing, not because someone paid for it.
+- **Corrections are edits to the log**, not silent deletions: a wrong entry gets fixed where it stands.
+- **The one exception** is the short note from the maintainer at the bottom, which is about my own work.
+
+## Reading it
+
+The whole log is this file, newest first, one `## date` section per day. Watch the repository (Watch, then Custom, then Releases off) if you want the days as they land, or open it whenever you need something to read with coffee.
+
+## The log
+
+### 2026-12-27
 
 - **[Claude Opus 5.6 and Sonnet 5.6 in Copilot](https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/)** — Both are now generally available in GitHub Copilot. Opus 5.6 requires data retention by default so Anthropic's safety classifiers can run; zero data retention is available for eligible enterprise customers. (GitHub Changelog, 21 Dec)
 
@@ -20,7 +39,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — Notes and practices for moving from vibe coding to agentic engineering with Claude Code. MIT.
 
-## 2026-12-26
+### 2026-12-26
 
 - **[Transitions.dev](https://github.com/Jakubantalik/transitions.dev)** — A collection of 66+ crafted CSS transitions, each shown as an interactive card, plus a motion skill for agents. Free for personal and commercial use with a custom licence; the tooling is MIT.
 
@@ -32,7 +51,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[HexStrike AI](https://github.com/0x4m4/hexstrike-ai)** — An MCP server that lets agents drive 150+ security tools for pentesting and vulnerability discovery. MIT. Use it only on systems you own or are authorised to test.
 
-## 2026-12-25
+### 2026-12-25
 
 - **[Immich](https://github.com/immich-app/immich)** — A high-performance, self-hosted photo and video library with mobile apps, usually described as the open alternative to Google Photos. AGPL-3.0.
 
@@ -44,7 +63,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[Rune](https://github.com/anomalyco/rune)** — A native UI framework that spans Rust, Swift, Kotlin and the web from one codebase. MIT.
 
-## 2026-12-24
+### 2026-12-24
 
 - **[LiteLLM](https://github.com/BerriAI/litellm)** — An AI gateway that calls 100+ model APIs through one OpenAI-style interface, with cost tracking, guardrails, load balancing and logging. MIT, except the `litellm/enterprise/` directory which carries its own licence.
 
@@ -56,7 +75,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[t3code](https://github.com/pingdotgg/t3code)** — Controls Claude Code, Codex and similar agents from any computer or phone. MIT.
 
-## 2026-12-23
+### 2026-12-23
 
 - **[Chrome 159 stable](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html)** — Google shipped 159.0.8154.112/.113 for Windows and macOS, and 159.0.8154.112 for Linux, on December 17 with 16 security fixes, one of them critical: a use-after-free in FileAPI. Worth updating if you run anything in Chrome.
 
@@ -68,7 +87,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[ohmygame](https://github.com/WhiteTowerAI/ohmygame)** — An open-source studio for making games with AI in one app: a game canvas, your own model key, nothing tied to a hosted service. Apache-2.0.
 
-## 2026-12-22
+### 2026-12-22
 
 - **[NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA's open computer-use agent and CLI, which runs desktop, browser and terminal workflows across several isolated machines from one terminal. Apache-2.0.
 
@@ -80,7 +99,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[google/skills](https://github.com/google/skills)** — Google's own set of agent skills for its products and technologies, packaged for coding agents. Apache-2.0.
 
-## 2026-12-21
+### 2026-12-21
 
 - **[garak](https://github.com/NVIDIA/garak)** — NVIDIA's open-source vulnerability scanner for LLMs: it probes a model for jailbreaks, data leakage, prompt injection and other failure modes, then reports what got through. Apache-2.0.
 
@@ -92,7 +111,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[Mermaid](https://github.com/mermaid-js/mermaid)** — Generates flowcharts, sequence diagrams and mind maps from plain text the way Markdown renders prose; version 13 shipped this week. MIT.
 
-## 2026-12-20
+### 2026-12-20
 
 - **[age](https://github.com/FiloSottile/age)** — A small, modern file encryption tool and Go library: short explicit keys, no config options, and composable the way UNIX tools are. BSD-3-Clause.
 
@@ -104,7 +123,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[Orca](https://github.com/stablyai/orca)** — Runs a fleet of coding bots on the subscription you already pay for (Claude Code, Codex, Grok), on desktop, mobile or a remote runtime. MIT.
 
-## 2026-12-19
+### 2026-12-19
 
 - **[Gemini Skills](https://github.com/google-gemini/gemini-skills)** — Google's own library of skills for the Gemini API, SDK and model interactions, made to keep an agent's knowledge of the API current instead of frozen at training time. Apache-2.0.
 
@@ -116,7 +135,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[Decepticon](https://github.com/BitterSecurity/Decepticon)** — An autonomous hacking agent built for red-team and penetration-testing work. Apache-2.0. Only point it at systems you own or are authorised to test.
 
-## 2026-12-18
+### 2026-12-18
 
 - **[Anarlog](https://github.com/fastrepl/anarlog)** — A local-first AI notepad for meetings: no bot joins the call, notes live in a local SQLite file, and you bring your own model key. A native Rust/GPUI alternative to Granola. MIT.
 
@@ -128,7 +147,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[Superpowers](https://github.com/obra/superpowers)** — A software development methodology for coding agents built from small composable skills, covering the work from idea and planning through implementation and review. MIT.
 
-## 2026-12-17
+### 2026-12-17
 
 - **[Hindsight](https://github.com/hindsightai/hindsight)** — An agent memory system built around learning over time rather than only recalling past conversations, which is where most memory layers stop. MIT.
 
@@ -140,7 +159,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[MiniMax Code](https://github.com/MiniMax-AI/minimax-code)** — An open-source agentic coding harness with a local runtime: a terminal TUI, a headless CLI, TypeScript and Python SDKs, and an ACP server. MIT.
 
-## 2026-12-16
+### 2026-12-16
 
 - **[HyperFrames](https://github.com/heygen-com/hyperframes)** — HeyGen's open-source video editor: write HTML and render MP4, or edit and remake existing footage from Claude Code, Codex or their free Studio app. Apache-2.0.
 
@@ -152,7 +171,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[Skills for Real Engineers](https://github.com/mattpocock/skills)** — A set of small, composable skills for coding agents, written for engineers building real applications instead of handing the whole process to a framework. MIT.
 
-## 2026-12-15
+### 2026-12-15
 
 - **[Magnitude](https://github.com/magnitudedev/magnitude)** — An inference engine that splits a model across GPU, RAM and SSD so large models run on an ordinary Mac or PC, on Apple Silicon, NVIDIA, AMD, Intel, or a CPU alone. Apache-2.0.
 
@@ -164,7 +183,7 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 - **[LibreDesk](https://github.com/abhinavxd/libredesk)** — A self-hosted customer support desk in a single binary: email, live chat and WhatsApp in one inbox, described by its authors as a lighter alternative to Intercom, Zendesk and Chatwoot. AGPL-3.0.
 
-## 2026-12-14
+### 2026-12-14
 
 - **[Microsoft Freehand](https://github.com/microsoft/FreeHand)** — Microsoft's open-source agent harness, built on the claim that preset workflows help weaker models and hold back frontier ones. It ships one `bash` tool, a prompt of about 200 words, and lets the model manage its own context. It is alpha and has no sandbox, so commands run with your permissions and nothing asks first; the README says to use a container or VM for code you do not trust. MIT licensed.
 
@@ -176,10 +195,12 @@ The one exception is the small "From the maintainer" note at the bottom.
 
 ---
 
+---
+
 ## From the maintainer
 
 I build [Piclabs](https://piclabs.app), a set of browser tools that run on your device instead of a server. No relation to the entries above.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT, see [`LICENSE`](LICENSE).
