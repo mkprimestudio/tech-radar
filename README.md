@@ -23,7 +23,7 @@ Three to five entries a day, newest first, each one linked to its original sourc
 
 ## Reading it
 
-The whole log is this file, newest first, one `## date` section per day. Watch the repository (Watch, then Custom, then Releases off) if you want the days as they land, or open it whenever you need something to read with coffee.
+The whole log is this file, newest first, one `### date` section per day. Watch the repository (Watch, then Custom, then Releases off) if you want the days as they land, or open it whenever you need something to read with coffee.
 
 ## The log
 
