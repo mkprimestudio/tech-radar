@@ -27,6 +27,18 @@ The whole log is this file, newest first, one `## date` section per day. Watch t
 
 ## The log
 
+### 2026-12-28
+
+- **[Node.js 26.15.1](https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability)** — Fixes a critical memory-corruption bug in `JSON.parse()` that affects every earlier 26.x release: a remote unauthenticated attacker who can send JSON can crash the process and, as the project demonstrated, run code on the server. The 24.x and 22.x lines ship older V8 versions and are not affected.
+
+- **[Vaultwarden](https://github.com/dani-garcia/vaultwarden)** — An unofficial Bitwarden-compatible password server written in Rust, small enough to run on modest hardware. AGPL-3.0.
+
+- **[Ardia](https://github.com/ardia-browser/ardia)** — A free open-source Chromium browser with Arc's sidebar layout, built-in uBlock Origin and a CLI that lets your own agents drive it, on desktop and mobile. GPL-3.0.
+
+- **[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** — A terminal UI plugin for the DSH agent harness, installed with one npm command. MIT.
+
+- **[RuView](https://github.com/ruvnet/RuView)** — Turns commodity WiFi signals into presence detection, spatial sensing and vital-sign monitoring without any camera. MIT.
+
 ### 2026-12-27
 
 - **[Claude Opus 5.6 and Sonnet 5.6 in Copilot](https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/)** — Both are now generally available in GitHub Copilot. Opus 5.6 requires data retention by default so Anthropic's safety classifiers can run; zero data retention is available for eligible enterprise customers. (GitHub Changelog, 21 Dec)
