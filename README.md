@@ -27,6 +27,18 @@ The whole log is this file, newest first, one `### date` section per day. Watch 
 
 ## The log
 
+### 2026-12-29
+
+- **[DBeaver](https://github.com/dbeaver/dbeaver)** — A free universal database tool and SQL client that talks to Postgres, MySQL, SQLite, Oracle, SQL Server, Snowflake and more from one window. Apache-2.0.
+
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** — A distributed, RESTful search and analytics engine, the open fork of Elasticsearch, with dashboards and plugins in sibling repositories. Apache-2.0.
+
+- **[Appwrite](https://github.com/appwrite/appwrite)** — A self-hostable backend for apps and agents in one package: auth, databases, storage, functions, messaging, hosting, realtime and a WAF. BSD-3-Clause.
+
+- **[Solid](https://github.com/solidjs/solid)** — A declarative JavaScript UI library built on fine-grained reactivity, without a virtual DOM. MIT.
+
+- **[optimizerDuck](https://github.com/itsfatduck/optimizerDuck)** — An open-source Windows optimisation and debloat tool covering performance, privacy and startup tweaks. GPL-3.0.
+
 ### 2026-12-28
 
 - **[Node.js 26.15.1](https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability)** — Fixes a critical memory-corruption bug in `JSON.parse()` that affects every earlier 26.x release: a remote unauthenticated attacker who can send JSON can crash the process and, as the project demonstrated, run code on the server. The 24.x and 22.x lines ship older V8 versions and are not affected.
