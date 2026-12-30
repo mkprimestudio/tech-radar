@@ -27,6 +27,18 @@ The whole log is this file, newest first, one `### date` section per day. Watch 
 
 ## The log
 
+### 2026-12-30
+
+- **[Horizon](https://github.com/Thysrael/Horizon)** — A personal AI news radar: it pulls a set of sources, ranks them with a model and pushes the short version to you through a webhook, Feishu bot or MCP. MIT.
+
+- **[Hugo](https://github.com/gohugoio/hugo)** — A static site generator written in Go, fast enough to rebuild a large site in seconds; v0.173.2 shipped on 27 December. Apache-2.0.
+
+- **[esbuild](https://github.com/evanw/esbuild)** — An extremely fast JavaScript and CSS bundler that also minifies and transpiles TypeScript and JSX. MIT.
+
+- **[pydantic](https://github.com/pydantic/pydantic)** — Data validation built on Python type hints, the layer most Python APIs and agent tools use to check inputs; v2.14.4 shipped in November. MIT.
+
+- **[ESLint](https://github.com/eslint/eslint)** — The JavaScript linter most projects still run in CI, now on the v10 line with v10.17.0 out on 11 December. MIT.
+
 ### 2026-12-29
 
 - **[DBeaver](https://github.com/dbeaver/dbeaver)** — A free universal database tool and SQL client that talks to Postgres, MySQL, SQLite, Oracle, SQL Server, Snowflake and more from one window. Apache-2.0.
