@@ -27,6 +27,18 @@ The whole log is this file, newest first, one `### date` section per day. Watch 
 
 ## The log
 
+### 2026-12-31
+
+- **[apple/container](https://github.com/apple/container)** — Apple's tool for running Linux containers in lightweight virtual machines on a Mac, written in Swift and tuned for Apple silicon; v1.8.0 shipped on 15 December. Apache-2.0.
+
+- **[Monica](https://github.com/monicahq/monica)** — A personal CRM that keeps the details of friends, family and business relationships, now pitched as a backend your agents can read from. AGPL-3.0.
+
+- **[Psalm](https://github.com/vimeo/psalm)** — A static analysis tool for PHP that does type inference and taint analysis to find bugs and security holes; 7.61.0 shipped today. MIT.
+
+- **[Peekaboo](https://github.com/openclaw/Peekaboo)** — A macOS CLI and optional MCP server that lets an agent capture screenshots and ask a local or remote vision model what is on screen. MIT.
+
+- **[Gumroad](https://github.com/antiwork/gumroad)** — Gumroad's own storefront codebase, published in the open and still shipping daily; the latest release landed today. MIT.
+
 ### 2026-12-30
 
 - **[Horizon](https://github.com/Thysrael/Horizon)** — A personal AI news radar: it pulls a set of sources, ranks them with a model and pushes the short version to you through a webhook, Feishu bot or MCP. MIT.
