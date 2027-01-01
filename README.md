@@ -27,6 +27,18 @@ The whole log is this file, newest first, one `### date` section per day. Watch 
 
 ## The log
 
+### 2027-01-01
+
+- **[Plausible Analytics](https://github.com/plausible/analytics)** — Privacy-first web analytics that needs no cookies and stays small enough to self-host; v3.2.2 is the current release. AGPL-3.0.
+
+- **[Pandoc](https://github.com/jgm/pandoc)** — The universal document converter: markdown, HTML, DOCX, LaTeX, EPUB and dozens more in either direction; 3.15 shipped on 17 December. GPL-2.0.
+
+- **[ShellCheck](https://github.com/koalaman/shellcheck)** — Static analysis for shell scripts that catches quoting bugs, unsafe globs and portability traps before they run; v0.12.0 shipped in December. GPL-3.0.
+
+- **[TeslaMate](https://github.com/teslamate-org/teslamate)** — A self-hosted data logger and dashboard for a Tesla, keeping the driving history on your own server. AGPL-3.0.
+
+- **[Livebook](https://github.com/livebook-dev/livebook)** — Interactive Elixir notebooks for code and data workflows, with charts and collaboration built in; v0.19.13 shipped on 16 December. Apache-2.0.
+
 ### 2026-12-31
 
 - **[apple/container](https://github.com/apple/container)** — Apple's tool for running Linux containers in lightweight virtual machines on a Mac, written in Swift and tuned for Apple silicon; v1.8.0 shipped on 15 December. Apache-2.0.
